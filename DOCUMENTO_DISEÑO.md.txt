@@ -1,0 +1,14 @@
+# 📄 AirGuard - Documento de Análisis y Diseño### 1. Vista Operativa y Contexto Urbano* 
+**Problema:** Los ciudadanos carecen de un portal centralizado, 
+intuitivo y en tiempo real para evaluar la calidad del aire (PM2.5, PM10) y recibir alertas de salud preventivas.
+* **Usuarios Objetivo:** Ciudadanos comunes, 
+deportistas al aire libre, padres de familia y población vulnerable (asmáticos).* **Objetivo del Sistema:** Consumir
+ datos de la API global OpenAQ, procesarlos,
+ almacenarlos en una base de datos y desplegar un mapa interactivo con semáforos de riesgo sanitario.
+### 2. Criterios de Interpretación (Normativa AQI Basada en la OMS)* **0 - 50 (Verde / Bueno):** Sin riesgo.
+ Actividades al aire libre normales.
+* **51 - 100 (Amarillo / Moderado):** Aceptable. Personas extremadamente sensibles deben reducir esfuerzo prolongado.
+* **101 - 150
+ (Naranja / Dañino para Grupos Sensibles):** Niños y adultos activos deben limitar esfuerzo prolongado al aire libre.
+* **151+ (Rojo / Dañino):** Evitar esfuerzo
+ prolongado. Alerta general de salud.
